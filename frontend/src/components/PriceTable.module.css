@@ -1,0 +1,135 @@
+.section {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  margin-bottom: var(--sp-8);
+}
+
+.tableWrapper {
+  overflow-x: auto;
+  width: 100%;
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  min-width: 900px;
+}
+
+thead th {
+  background: var(--bg-surface);
+  padding: var(--sp-4) var(--sp-6);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid var(--border-subtle);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.row {
+  border-bottom: 1px solid var(--border-subtle);
+  cursor: pointer;
+  transition: background var(--t-base);
+}
+
+.row:hover {
+  background: var(--accent-blue-dim);
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.row td {
+  padding: var(--sp-5) var(--sp-6);
+  vertical-align: middle;
+}
+
+.rankCell {
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-weight: 500;
+}
+
+.checkbox {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: var(--accent-blue);
+}
+
+.coinCell {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+}
+
+.coinLogo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  color: #fff;
+  flex-shrink: 0;
+  box-shadow: var(--shadow-card);
+}
+
+.coinName {
+  font-weight: 600;
+  font-size: var(--fs-base);
+  color: var(--text-primary);
+}
+
+.coinSymbol {
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.priceCell {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: var(--fs-base);
+  color: var(--text-primary);
+  text-align: right;
+}
+
+.changeCell {
+  text-align: right;
+}
+
+.changeBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: var(--sp-1) var(--sp-3);
+  border-radius: var(--r-sm);
+  font-weight: 600;
+  font-size: var(--fs-sm);
+}
+
+.changeUp {
+  background: var(--accent-green-dim);
+  color: var(--accent-green);
+}
+
+.changeDown {
+  background: var(--accent-red-dim);
+  color: var(--accent-red);
+}
+
+.volumeCell {
+  text-align: right;
+  color: var(--text-muted);
+  font-weight: 500;
+}

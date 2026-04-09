@@ -1,0 +1,328 @@
+.pageContainer {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: transparent;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  justify-content: center;
+  background: rgba(13, 21, 36, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.headerContent {
+  width: 100%;
+  max-width: 1280px;
+  padding: var(--sp-4) var(--sp-4);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@media (min-width: 640px) {
+  .headerContent {
+    padding-left: var(--sp-6);
+    padding-right: var(--sp-6);
+  }
+}
+
+@media (min-width: 1024px) {
+  .headerContent {
+    padding-left: var(--sp-8);
+    padding-right: var(--sp-8);
+  }
+}
+
+.leftSection {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+}
+
+.backLink {
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-1);
+  transition: color var(--t-base);
+}
+
+.backLink:hover {
+  color: var(--accent-cyan);
+}
+
+.logoText {
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  background: linear-gradient(to right, var(--accent-blue), var(--accent-cyan));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-left: var(--sp-2);
+}
+
+.connectionStatus {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+}
+
+.mainContent {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contentWrapper {
+  width: 100%;
+  max-width: 1280px;
+  padding: var(--sp-8) var(--sp-4);
+}
+
+@media (min-width: 640px) {
+  .contentWrapper {
+    padding-left: var(--sp-6);
+    padding-right: var(--sp-6);
+  }
+}
+
+@media (min-width: 1024px) {
+  .contentWrapper {
+    padding-left: var(--sp-8);
+    padding-right: var(--sp-8);
+  }
+}
+
+.loadingWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--sp-16) 0;
+  min-height: 60vh;
+}
+
+.errorWrapper {
+  background: rgba(244, 63, 94, 0.1);
+  border: 1px solid var(--accent-red);
+  color: var(--accent-red);
+  padding: var(--sp-4);
+  border-radius: var(--r-md);
+}
+
+.detailGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-8);
+  width: 100%;
+  padding-bottom: var(--sp-8);
+}
+
+@media (min-width: 1024px) {
+  .detailGrid {
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+.priceHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  width: 100%;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--r-lg);
+  padding: var(--sp-6);
+  box-shadow: var(--shadow-card);
+}
+
+@media (min-width: 1024px) {
+  .priceHeader {
+    grid-column: span 12;
+  }
+}
+
+.coinInfo {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.coinIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: var(--fs-base);
+  font-weight: 700;
+  box-shadow: var(--shadow-glow-blue);
+  background: var(--accent-blue-dim);
+  color: var(--accent-blue);
+  border: 1px solid var(--accent-blue);
+}
+
+.coinTitle {
+  display: flex;
+  flex-direction: column;
+}
+
+.coinSymbolRaw {
+  font-family: var(--font-display);
+  font-size: var(--fs-2xl);
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.coinSymbolPair {
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+}
+
+.priceSection {
+  text-align: right;
+}
+
+.priceValue {
+  font-size: var(--fs-3xl);
+  font-weight: 700;
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+}
+
+.priceChange {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  margin-top: var(--sp-1);
+}
+
+.volumeSection {
+  text-align: right;
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+}
+
+.volumeLabel {
+  margin-bottom: var(--sp-1);
+}
+
+.volumeValue {
+  color: var(--text-primary);
+  font-weight: 500;
+  font-size: var(--fs-base);
+}
+
+.chartSection {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--r-lg);
+  padding: var(--sp-6);
+  box-shadow: var(--shadow-card);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 520px;
+  height: 520px;
+}
+
+@media (min-width: 1024px) {
+  .chartSection {
+    grid-column: span 8;
+  }
+}
+
+.chartHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--sp-4);
+}
+
+.chartTitle {
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--fs-sm);
+}
+
+.timeframeSelector {
+  display: flex;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: var(--r-md);
+  padding: var(--sp-1);
+}
+
+.tfButton {
+  padding: var(--sp-1) var(--sp-3);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  border-radius: var(--r-sm);
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all var(--t-base);
+}
+
+.tfButton:hover {
+  color: var(--text-primary);
+}
+
+.tfButtonActive {
+  background: var(--accent-blue);
+  color: #fff;
+  box-shadow: var(--shadow-card);
+}
+
+.chartWrapper {
+  flex: 1;
+  width: 100%;
+  position: relative;
+}
+
+.chartLoadingOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: var(--r-md);
+}
+
+.signalSection {
+  height: 100%;
+}
+
+@media (min-width: 1024px) {
+  .signalSection {
+    grid-column: span 4;
+  }
+}
+
+.backtestSection {
+  width: 100%;
+}
+
+@media (min-width: 1024px) {
+  .backtestSection {
+    grid-column: span 12;
+  }
+}
